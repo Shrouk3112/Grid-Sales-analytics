@@ -95,5 +95,6 @@ A per-product breakdown across 2023–2025 showing revenue and margin % by year,
 4. Review `Grid_Sales.SQL` for the full logic behind the numbers
 
 ## 👤 Author
+Shoroq Mohamed
 
 **Add your name here**
