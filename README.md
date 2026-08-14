@@ -93,8 +93,3 @@ A per-product breakdown across 2023–2025 showing revenue and margin % by year,
 2. Use the **Year/Quarter** filter to select a period, and check a box under **Metric Selector** (e.g. Revenue) for the KPI trend chart to display
 3. Switch to the **Products** page for the pricing/margin breakdown
 4. Review `Grid_Sales.SQL` for the full logic behind the numbers
-
-## 👤 Author
-Shoroq Mohamed
-
-**Add your name here**
